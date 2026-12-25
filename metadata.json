@@ -1,0 +1,6 @@
+{
+  "name": "UnoChat",
+  "description": "تطبيق محادثة ذكاء اصطناعي مشابه لـ ChatGPT مرتبط بمفاتيح UnoRouter لاختيار النماذج وإرسال الصور والمقاطع مع حفظ المحادثات محلياً وتصدير APK عبر GitHub Actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
